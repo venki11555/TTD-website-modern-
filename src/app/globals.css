@@ -1,0 +1,266 @@
+@import "tailwindcss";
+
+:root {
+  --ttd-obsidian: #070e21;
+  --ttd-midnight: #0c1733;
+  --ttd-midnight-deep: #060c1d;
+  --ttd-kumkum: #8b0f0c;
+  --ttd-maroon: #7b0406;
+  --ttd-saffron: #c74a02;
+  --ttd-saffron-bright: #e06506;
+  --ttd-vermilion: #a40609;
+  --ttd-gold: #dfb15b;
+  --ttd-gold-deep: #b88424;
+  --ttd-ivory: #f9f5ef;
+  --ttd-cream: #fdf8f2;
+  --ttd-row-alt: #f7e8e0;
+  --ttd-ink: #1c140e;
+  --ttd-ink-muted: #524134;
+  --ttd-border: #dec6b0;
+  --ttd-container: 1380px;
+}
+
+@media (min-width: 1536px) {
+  :root {
+    --ttd-container: 1520px;
+  }
+}
+
+@media (min-width: 1920px) {
+  :root {
+    --ttd-container: 1680px;
+  }
+}
+
+@media (min-width: 2560px) {
+  :root {
+    --ttd-container: 1920px;
+  }
+}
+
+@theme inline {
+  --color-background: var(--ttd-ivory);
+  --color-foreground: var(--ttd-ink);
+  --font-serif: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Noto Serif Telugu", "Nirmala UI", serif;
+  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Noto Sans Telugu", "Nirmala UI", Gautami, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "Segoe UI Mono", Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: clamp(14.5px, 0.18vw + 13.8px, 17px);
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+html[data-text-scale="sm"] {
+  font-size: clamp(13px, 0.16vw + 12.6px, 15.5px);
+}
+
+html[data-text-scale="lg"] {
+  font-size: clamp(16.5px, 0.22vw + 15.6px, 19.5px);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f9f5ef;
+  color: #1c140e;
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Noto Sans Telugu", "Nirmala UI", Gautami, sans-serif;
+  overflow-x: clip;
+}
+
+.ttd-shell {
+  width: 100%;
+  max-width: var(--ttd-container);
+  margin-inline: auto;
+  padding-inline: clamp(0.875rem, 2.2vw, 2.75rem);
+}
+
+/* Full-width header container so wide screens never cram desktop nav items */
+.ttd-nav-shell {
+  width: 100%;
+  max-width: 1960px;
+  margin-inline: auto;
+  padding-inline: clamp(0.75rem, 1.8vw, 2.25rem);
+}
+
+/* Explicit CSS classes guaranteeing dark midnight/gold header never washes out */
+.ttd-utility-bar {
+  background: linear-gradient(90deg, #040917 0%, #0b1634 50%, #040917 100%);
+  border-bottom: 1px solid rgba(229, 179, 76, 0.3);
+  color: #ffffff;
+}
+
+.ttd-royal-navbar {
+  background:
+    radial-gradient(58% 140% at 14% 50%, rgba(229, 179, 76, 0.12) 0%, transparent 65%),
+    radial-gradient(48% 120% at 86% 50%, rgba(164, 6, 9, 0.18) 0%, transparent 70%),
+    linear-gradient(180deg, #060e24 0%, #091533 65%, #071028 100%);
+  color: #ffffff;
+}
+
+.ttd-nav-capsule {
+  background: linear-gradient(180deg, rgba(19, 33, 69, 0.92) 0%, rgba(10, 19, 43, 0.96) 100%);
+  border: 1px solid rgba(229, 179, 76, 0.38);
+  box-shadow: inset 0 1px 0 rgba(248, 223, 156, 0.16), 0 4px 16px rgba(0, 0, 0, 0.32);
+}
+
+.ttd-lang-popover {
+  background-color: #08122b;
+  border: 1px solid rgba(229, 179, 76, 0.55);
+  border-top: 2px solid #e5b34c;
+  color: #ffffff;
+}
+
+.ttd-dropdown-card {
+  background-color: #fffdf9;
+  color: #1c140e;
+  border: 1px solid #dec6b0;
+  border-top: 4px solid #8b0f0c;
+  box-shadow: 0 22px 50px rgba(4, 9, 24, 0.48);
+}
+
+.ttd-dropdown-header {
+  background: linear-gradient(90deg, #8b0f0c 0%, #a4180c 50%, #8b0f0c 100%);
+  color: #fde2a6;
+  border-bottom: 1px solid rgba(229, 179, 76, 0.45);
+}
+
+.ttd-mobile-drawer {
+  background: linear-gradient(180deg, #08122b 0%, #050b1c 100%);
+  border-top: 1px solid rgba(229, 179, 76, 0.38);
+  color: #ffffff;
+}
+
+/* Official tirumala.org parchment scroll look for Day Schedules */
+.ttd-parchment-scroll {
+  background: linear-gradient(180deg, #eed297 0%, #f9ecc9 16%, #fdf5de 52%, #f7e4b6 86%, #e8c37c 100%);
+}
+
+/* Official tirumala.org saffron footer texture blend */
+.ttd-official-footer {
+  background-color: #bd4808;
+  background-image:
+    linear-gradient(180deg, rgba(164, 54, 4, 0.92) 0%, rgba(132, 34, 6, 0.96) 100%),
+    url("/images/ttd/foot-bg.jpg");
+  background-repeat: repeat;
+}
+
+/* Traditional Animated Keyframes */
+@keyframes ttd-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ttd-nav-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ttd-gold-sweep {
+  0% {
+    background-position: -180% 0;
+  }
+  100% {
+    background-position: 220% 0;
+  }
+}
+
+@keyframes ttd-diya-breathe {
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes ttd-audio-bar {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-ttd-fade {
+  animation: ttd-fade-in 0.35s ease-out;
+}
+
+.animate-ttd-nav-reveal {
+  animation: ttd-nav-reveal 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  transform-origin: top center;
+}
+
+.animate-ttd-diya {
+  animation: ttd-diya-breathe 3.2s ease-in-out infinite;
+}
+
+.ttd-gold-shimmer {
+  background-image: linear-gradient(
+    115deg,
+    #cfa045 0%,
+    #e9c26d 32%,
+    #fff2c6 48%,
+    #e9c26d 64%,
+    #c6912c 100%
+  );
+  background-size: 240% 100%;
+  transition: filter 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+.ttd-gold-shimmer:hover {
+  animation: ttd-gold-sweep 1.25s ease forwards;
+}
+
+.ttd-bar-1 {
+  animation: ttd-audio-bar 0.85s ease-in-out infinite;
+}
+.ttd-bar-2 {
+  animation: ttd-audio-bar 0.65s ease-in-out 0.18s infinite;
+}
+.ttd-bar-3 {
+  animation: ttd-audio-bar 0.95s ease-in-out 0.32s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html,
+  body {
+    scroll-behavior: auto;
+  }
+  .animate-ttd-fade,
+  .animate-ttd-nav-reveal,
+  .animate-ttd-diya,
+  .ttd-bar-1,
+  .ttd-bar-2,
+  .ttd-bar-3 {
+    animation: none !important;
+  }
+  .ttd-gold-shimmer:hover {
+    animation: none !important;
+  }
+  .motion-safe-pulse {
+    animation: none !important;
+  }
+}
