@@ -10,6 +10,8 @@ const localIpv4Addresses = Object.values(os.networkInterfaces())
   .map((iface) => iface.address);
 
 const nextConfig: NextConfig = {
+  output: "export",
+  basePath: process.env.NEXT_PUBLIC_BASE_PATH ?? "",
   allowedDevOrigins: Array.from(
     new Set([
       "127.0.0.1",

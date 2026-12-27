@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import type { CSSProperties } from "react";
+import { assetPath } from "@/lib/assetPath";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -13,7 +15,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="h-full antialiased">
+    <html
+      lang="en"
+      className="h-full antialiased"
+      style={
+        {
+          "--ttd-footer-texture": `url("${assetPath("/images/ttd/foot-bg.jpg")}")`,
+        } as CSSProperties
+      }
+    >
       <body className="min-h-full flex flex-col bg-[#f9f5ef] text-[#1c140e]">
         {children}
       </body>

@@ -1,4 +1,5 @@
 "use client";
+import { assetPath } from "@/lib/assetPath";
 
 import React, { useState } from "react";
 import Image from "next/image";
@@ -606,7 +607,7 @@ export default function ServiceGrid({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center bg-white border border-[#dec6b0] rounded-lg p-4 sm:p-6 shadow-xs">
             <div className="lg:col-span-5 relative aspect-[16/9] w-full bg-[#fdf8f2] rounded border border-[#e6d2bf] overflow-hidden">
               <Image
-                src="/images/ttd/panchagavya-products.png"
+                src={assetPath("/images/ttd/panchagavya-products.png")}
                 alt="Official Namami Govinda TTD Panchagavya Products Collection"
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"

@@ -1,4 +1,5 @@
 "use client";
+import { assetPath } from "@/lib/assetPath";
 
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
@@ -34,19 +35,19 @@ interface HeroBannerAndTickerProps {
 const HERO_SLIDES = [
   {
     id: "sanctuary-twilight",
-    src: "/images/hero-full-sanctuary.jpg",
+    src: assetPath("/images/hero-full-sanctuary.jpg"),
     alt: "Tirumala Sri Venkateswara Swamy with Sridevi and Bhudevi in Golden Prabhavali over Seshachalam Hills",
     fitClass: "object-cover object-center",
   },
   {
     id: "ananda-nilayam-night",
-    src: "/images/ttd/temple-illumination.jpg",
+    src: assetPath("/images/ttd/temple-illumination.jpg"),
     alt: "Tirumala Sri Vari Temple illuminated during Brahmotsavam festival",
     fitClass: "object-cover object-center",
   },
   {
     id: "temple-complex-evening",
-    src: "/images/ttd/temple-night.jpg",
+    src: assetPath("/images/ttd/temple-night.jpg"),
     alt: "Ananda Nilayam Vimanam and Mahadwaram evening illumination",
     fitClass: "object-cover object-center",
   },

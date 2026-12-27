@@ -7,6 +7,9 @@ import {
   ScheduleSlot,
 } from "@/data/portalData";
 
+// GitHub Pages serves a static export, so this payload is generated at build time.
+export const dynamic = "force-static";
+
 function stripHtml(input: string): string {
   return input
     .replace(/<script[\s\S]*?<\/script>/gi, " ")

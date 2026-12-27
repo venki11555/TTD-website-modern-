@@ -1,4 +1,5 @@
 "use client";
+import { assetPath } from "@/lib/assetPath";
 
 import React from "react";
 import Image from "next/image";
@@ -129,7 +130,7 @@ export default function QuickActionsBar({
               className="relative flex-1 min-h-[72px] w-full rounded-md overflow-hidden border border-[#962602] shadow-xs group cursor-pointer text-left"
             >
               <Image
-                src="/images/ttd/srivani-temple.jpg"
+                src={assetPath("/images/ttd/srivani-temple.jpg")}
                 alt="SRIVANI Trust Temple Endowment"
                 fill
                 sizes="(max-width: 640px) 100vw, 25vw"

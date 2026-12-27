@@ -1,4 +1,5 @@
 "use client";
+import { assetPath } from "@/lib/assetPath";
 
 import React from "react";
 import Image from "next/image";
@@ -74,7 +75,7 @@ export default function PortalFooter({
             <div className="flex items-center gap-3">
               <div className="bg-white rounded-full p-0.5 ring-1 ring-[#ffd78a] shrink-0">
                 <Image
-                  src="/images/ttd/TTD-Logo.png"
+                  src={assetPath("/images/ttd/TTD-Logo.png")}
                   alt="Tirumala Tirupati Devasthanams Emblem"
                   width={42}
                   height={38}

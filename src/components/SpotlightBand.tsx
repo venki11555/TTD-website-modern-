@@ -1,4 +1,5 @@
 "use client";
+import { assetPath } from "@/lib/assetPath";
 
 import React from "react";
 import Image from "next/image";
@@ -40,7 +41,7 @@ export default function SpotlightBand({
           <article className="md:col-span-12 lg:col-span-5 grid grid-cols-1 sm:grid-cols-12 gap-5 items-center bg-[#fdf8f2] border border-[#dec6b0] rounded-lg p-4 sm:p-5">
             <div className="sm:col-span-5 relative aspect-[2/3] w-full max-w-[230px] mx-auto rounded-md overflow-hidden border-2 border-[#b88424]/70 shadow-sm bg-[#1a0b08]">
               <Image
-                src="/images/ttd/srinivasa-kalyanam.jpg"
+                src={assetPath("/images/ttd/srinivasa-kalyanam.jpg")}
                 alt="Sri Malayappa Swamy adorned with garlands — Official tirumala.org photograph"
                 fill
                 sizes="(max-width: 640px) 230px, 220px"
@@ -185,7 +186,7 @@ export default function SpotlightBand({
                 className="group relative aspect-[3/2] w-full rounded overflow-hidden bg-[#0a142d] border border-[#dec6b0] text-left cursor-pointer"
               >
                 <Image
-                  src="/images/ttd/temple-night.jpg"
+                  src={assetPath("/images/ttd/temple-night.jpg")}
                   alt="Illuminated Sri Vari Temple Complex — SVBC Broadcast"
                   fill
                   sizes="(max-width: 1024px) 100vw, 340px"

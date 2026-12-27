@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import { assetPath } from "@/lib/assetPath";
 import {
   INITIAL_SSD_STATUS,
   INITIAL_DAY_SCHEDULES,
@@ -69,7 +70,7 @@ export default function TirumalaPortal() {
 
   useEffect(() => {
     let cancelled = false;
-    fetch("/api/ttd-live", { cache: "no-store" })
+    fetch(assetPath("/api/ttd-live.json"), { cache: "no-store" })
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
         if (!cancelled && data) {
@@ -88,7 +89,7 @@ export default function TirumalaPortal() {
   const handleManualSync = async () => {
     setIsSyncing(true);
     try {
-      const res = await fetch("/api/ttd-live", { cache: "no-store" });
+      const res = await fetch(assetPath("/api/ttd-live.json"), { cache: "no-store" });
       if (res.ok) {
         const data = await res.json();
         applyLivePayload(data);

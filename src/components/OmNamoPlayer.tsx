@@ -1,4 +1,5 @@
 "use client";
+import { assetPath } from "@/lib/assetPath";
 
 import React, { useEffect, useRef, useState } from "react";
 import { Volume2, VolumeX, Play, Pause } from "lucide-react";
@@ -25,7 +26,7 @@ export default function OmNamoPlayer() {
   };
 
   useEffect(() => {
-    const audio = new Audio("/audio/om-namo-venkatesaya.mp3");
+    const audio = new Audio(assetPath("/audio/om-namo-venkatesaya.mp3"));
     audio.loop = true;
     audio.preload = "auto";
     audio.volume = 0.45;

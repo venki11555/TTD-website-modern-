@@ -1,3 +1,4 @@
+import { assetPath } from "@/lib/assetPath";
 export interface NavMenuItem {
   label: string;
   id: string;
@@ -422,7 +423,7 @@ export const CORE_SERVICES: ServiceCardData[] = [
     id: "sevas",
     title: "SEVAS",
     subtitle: "Arjitha, Daily, Weekly & Annual Temple Rituals",
-    image: "/images/ttd/1.png",
+    image: assetPath("/images/ttd/1.png"),
     imageAlt: "Official TTD Utsava Murthy Sri Malayappa Swamy adorned for Sevas",
     links: [
       {
@@ -466,7 +467,7 @@ export const CORE_SERVICES: ServiceCardData[] = [
     id: "darshan",
     title: "DARSHAN",
     subtitle: "Queue Complex Entry, SSD & Special Darshan",
-    image: "/images/ttd/temple-aerial.jpg",
+    image: assetPath("/images/ttd/temple-aerial.jpg"),
     imageAlt: "Tirumala Temple Complex and Vaikuntam Queue Complex overlooking Seshachalam Hills",
     links: [
       {
@@ -511,7 +512,7 @@ export const CORE_SERVICES: ServiceCardData[] = [
     id: "accommodation",
     title: "ACCOMMODATION",
     subtitle: "Tirumala CRO, Srinivasam, Madhavam & Vishnu Nivasam",
-    image: "/images/ttd/Block3-Img.gif",
+    image: assetPath("/images/ttd/Block3-Img.gif"),
     imageAlt: "Tirumala Tirupati Devasthanams Pilgrim Guest House Complex",
     links: [
       {
@@ -643,7 +644,7 @@ export const INITIATIVE_CARDS: ServiceCardData[] = [
     id: "panchagavya",
     title: "PANCHAGAVYA PRODUCTS",
     subtitle: "Namami Govinda — 14 Sacred Cow-Based Herbal Products",
-    image: "/images/ttd/Banner1.png",
+    image: assetPath("/images/ttd/Banner1.png"),
     imageAlt: "Namami Govinda Panchagavya Based Herbal Products official banner",
     brandBanner: "Namami Govinda",
     links: PANCHAGAVYA_FULL_CATALOG.slice(0, 5),
@@ -662,7 +663,7 @@ export const INITIATIVE_CARDS: ServiceCardData[] = [
     id: "schemes-trusts",
     title: "SCHEMES & TRUSTS",
     subtitle: "Charitable Endowments Eligible Under Section 80(G)",
-    image: "/images/ttd/srivani-temple.jpg",
+    image: assetPath("/images/ttd/srivani-temple.jpg"),
     imageAlt: "Newly constructed Sri Venkateswara Swamy Temple under TTD SRIVANI Trust",
     links: [
       {
@@ -731,7 +732,7 @@ export const INITIATIVE_CARDS: ServiceCardData[] = [
     id: "social-service",
     title: "SOCIAL SERVICE",
     subtitle: "Medical Care, Education, Dharmic Outreach & Publications",
-    image: "/images/ttd/qline-seva.jpg",
+    image: assetPath("/images/ttd/qline-seva.jpg"),
     imageAlt: "TTD Srivari Sevaks distributing food and water to pilgrims in queue lines",
     links: [
       {
@@ -1161,7 +1162,7 @@ export const UPDATES_ROWS: UpdateRow[] = [
 export const OFFICIAL_GALLERY_PHOTOS: GalleryPhotoItem[] = [
   {
     id: "garuda-vahanam",
-    src: "/images/ttd/garuda-vahanam.jpg",
+    src: assetPath("/images/ttd/garuda-vahanam.jpg"),
     alt: "Sri Malayappa Swamy adorned on Garuda Vahanam during Tirumala Brahmotsavams",
     title: "Sri Malayappa Swamy — Garuda Vahanam",
     subtitle: "Annual Brahmotsavams · Official TTD Archive",
@@ -1172,7 +1173,7 @@ export const OFFICIAL_GALLERY_PHOTOS: GalleryPhotoItem[] = [
   },
   {
     id: "hamsa-vahanam",
-    src: "/images/ttd/hamsa-vahanam.jpg",
+    src: assetPath("/images/ttd/hamsa-vahanam.jpg"),
     alt: "Sri Malayappa Swamy seated on Hamsa Vahanam during Brahmotsavams",
     title: "Sri Malayappa Swamy — Hamsa Vahanam",
     subtitle: "Vahana Seva Archive · Official tirumala.org",
@@ -1183,7 +1184,7 @@ export const OFFICIAL_GALLERY_PHOTOS: GalleryPhotoItem[] = [
   },
   {
     id: "temple-illumination",
-    src: "/images/ttd/temple-illumination.jpg",
+    src: assetPath("/images/ttd/temple-illumination.jpg"),
     alt: "Illuminated Ananda Nilayam and Gopurams at Tirumala Temple during festival",
     title: "Srivari Temple Festival Illumination",
     subtitle: "Ananda Nilayam & Mahadwaram · Official TTD News Photo",
@@ -1194,7 +1195,7 @@ export const OFFICIAL_GALLERY_PHOTOS: GalleryPhotoItem[] = [
   },
   {
     id: "temple-night",
-    src: "/images/ttd/temple-night.jpg",
+    src: assetPath("/images/ttd/temple-night.jpg"),
     alt: "Illuminated Ananda Nilayam and Mahadwaram at Tirumala Temple",
     title: "Ananda Nilayam & Mahadwaram Illumination",
     subtitle: "Tirumala Temple Complex · Official TTD Photo Archive",
@@ -1205,7 +1206,7 @@ export const OFFICIAL_GALLERY_PHOTOS: GalleryPhotoItem[] = [
   },
   {
     id: "temple-ratham",
-    src: "/images/ttd/temple-ratham.jpg",
+    src: assetPath("/images/ttd/temple-ratham.jpg"),
     alt: "Swarna Ratham Golden Chariot procession along Tirumala Mada Streets",
     title: "Swarna Ratham (Golden Chariot) — Mada Streets",
     subtitle: "Sacred Chariot Procession · Official TTD Photo Archive",
@@ -1216,7 +1217,7 @@ export const OFFICIAL_GALLERY_PHOTOS: GalleryPhotoItem[] = [
   },
   {
     id: "temple-pushkarini",
-    src: "/images/ttd/temple-pushkarini.jpg",
+    src: assetPath("/images/ttd/temple-pushkarini.jpg"),
     alt: "Swami Pushkarini illuminated during Teppotsavam Float Festival",
     title: "Swami Pushkarini Teppotsavam",
     subtitle: "Sacred Tank Float Festival · Official TTD Photo Archive",
@@ -1227,7 +1228,7 @@ export const OFFICIAL_GALLERY_PHOTOS: GalleryPhotoItem[] = [
   },
   {
     id: "temple-gopuram",
-    src: "/images/ttd/temple-gopuram.jpg",
+    src: assetPath("/images/ttd/temple-gopuram.jpg"),
     alt: "Devotees approaching Tirumala Temple Mahadwaram Gopuram",
     title: "Maha Dwaram Gopuram Entrance",
     subtitle: "Pilgrim Approach · Official TTD Temple Archive",
@@ -1238,7 +1239,7 @@ export const OFFICIAL_GALLERY_PHOTOS: GalleryPhotoItem[] = [
   },
   {
     id: "gopooja-gosala",
-    src: "/images/ttd/gopooja.jpg",
+    src: assetPath("/images/ttd/gopooja.jpg"),
     alt: "Devotees performing Go-Pooja at TTD Sri Venkateswara Gosamrakshana Shala",
     title: "S.V. Gosamrakshana Shala — Go Pooja",
     subtitle: "Tirupati Dairy & Panchagavya Wing · Official TTD Archive",

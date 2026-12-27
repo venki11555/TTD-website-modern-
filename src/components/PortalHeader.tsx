@@ -1,4 +1,5 @@
 "use client";
+import { assetPath } from "@/lib/assetPath";
 
 import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
@@ -258,7 +259,7 @@ export default function PortalHeader({
               />
               <div className="relative bg-white rounded-full p-0.5 ring-2 ring-[#e5b34c] shadow-md">
                 <Image
-                  src="/images/ttd/TTD-Logo.png"
+                  src={assetPath("/images/ttd/TTD-Logo.png")}
                   alt="Tirumala Tirupati Devasthanams Logo"
                   width={44}
                   height={39}
@@ -283,7 +284,7 @@ export default function PortalHeader({
             {/* Traditional Temple Vimanam Niche Frame on Wide Desktop Viewports */}
             <div className="hidden 2xl:block relative w-8 h-9 rounded-t-full rounded-b-sm overflow-hidden border border-[#e5b34c]/75 shadow-sm shrink-0 ml-1 group-hover:border-[#fff2c6] transition-colors">
               <Image
-                src="/images/ttd/Gopuram.jpg"
+                src={assetPath("/images/ttd/Gopuram.jpg")}
                 alt="Ananda Nilayam Vimanam"
                 fill
                 sizes="32px"
